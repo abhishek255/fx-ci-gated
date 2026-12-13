@@ -9,3 +9,7 @@ npm test
 ```
 
 Node 22 (see `.nvmrc`).
+
+## Release notes
+
+Releases are cut from the main branch.
