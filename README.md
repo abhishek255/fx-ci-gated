@@ -9,3 +9,7 @@ npm test
 ```
 
 Node 22 (see `.nvmrc`).
+
+## Status
+
+Merges to main wait for CI to pass.
