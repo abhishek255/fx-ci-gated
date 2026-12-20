@@ -9,3 +9,4 @@ npm test
 ```
 
 Node 22 (see `.nvmrc`).
+This fixture verifies the review gate.
